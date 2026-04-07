@@ -1,0 +1,4 @@
+requests
+lxml
+camelot-py[cv]
+pandas>=2.0
